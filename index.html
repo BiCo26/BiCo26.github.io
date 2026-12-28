@@ -1,13 +1,12 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description"
-    content="Bianca Cortes — Technical Product Manager building enterprise platforms, API-driven products, and AI workflows.">
-  <title>Bianca Cortes | Technical Product Manager</title>
-
-  <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Bianca Cortes — Technical Product Manager building enterprise platforms, API-driven products, and AI workflows." name="description"/>
+<title>Bianca Cortes | Technical Product Manager</title>
+<style>
     :root {
       color-scheme: dark;
       --background: #101719;
@@ -286,221 +285,162 @@
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
     }
-  </style>
+  
+    .screenshot-grid { display:grid; grid-template-columns: 1fr 1fr; gap:1rem; align-items:start; margin-top:1.5rem; }
+    .screenshot-grid .project-figure { margin:0; }
+    .workflow { display:flex; align-items:center; flex-wrap:wrap; gap:.6rem; margin:1.5rem 0; color:var(--muted); font-size:.9rem; }
+    .workflow span:nth-child(odd) { border:1px solid var(--border); padding:.55rem .75rem; border-radius:8px; background:var(--background); }
+    @media (max-width:760px) { .screenshot-grid { grid-template-columns:1fr; } }
+</style>
 </head>
-
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <div class="container">
-    <header>
-      <a class="brand" href="#main">Bianca Cortes</a>
-      <nav aria-label="Main navigation">
-        <a href="#impact">Product impact</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Connect</a>
-      </nav>
-    </header>
-
-    <main id="main">
-      <section class="hero" aria-labelledby="intro-title">
-        <p class="eyebrow">AI · Enterprise Platforms · APIs</p>
-        <h1 id="intro-title">Bianca Cortes</h1>
-        <p class="role">Technical Product Manager</p>
-
-        <p class="intro">
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="container">
+<header>
+<a class="brand" href="#main">Bianca Cortes</a>
+<nav aria-label="Main navigation">
+<a href="#impact">Product impact</a>
+<a href="#projects">Projects</a>
+<a href="#ai-lab">AI Lab</a><a href="#contact">Connect</a>
+</nav>
+</header>
+<main id="main">
+<section aria-labelledby="intro-title" class="hero">
+<p class="eyebrow">AI · Enterprise Platforms · APIs</p>
+<h1 id="intro-title">Bianca Cortes</h1>
+<p class="role">Technical Product Manager</p>
+<p class="intro">
           I turn customer needs and complex technical challenges into
           products people use. With 7+ years across enterprise SaaS,
           travel, insurance, and data platforms, I lead products from
           discovery through launch and iteration.
         </p>
 
-        <p class="intro">
-          I’m also building Jobzy, a personal AI-powered job-search
-          assistant, to deepen my hands-on experience with AI workflows
-          and product development.
-        </p>
-
-        <div class="actions">
-          <a class="button primary" href="#projects">Explore Projects</a>
-          <a class="button" href="https://github.com/BiCo26">
+<div class="actions">
+<a class="button primary" href="#projects">Explore Projects</a>
+<a class="button" href="https://github.com/BiCo26">
             View GitHub profile
           </a>
-        </div>
-      </section>
-
-      <section id="impact" aria-labelledby="impact-title">
-        <h2 id="impact-title">Selected product impact</h2>
-        <p class="section-intro">
-          From customer-facing discovery to operational automation:
-          a few examples of products I’ve helped deliver.
-        </p>
-
-        <div class="cards">
-          <article class="card">
-            <h3>Travel + Leisure</h3>
-            <span class="highlight">50% adoption</span>
-            <p>
-              Delivered Date-Only Search, influencing approximately
-              25% of bookings.
-            </p>
-          </article>
-
-          <article class="card">
-            <h3>NBA</h3>
-            <span class="highlight">8+ hours saved</span>
-            <p>
-              Led a data optimization initiative with Data Engineering,
-              automating SQL pipelines into a self-service Tableau
-              dashboard and eliminating manual work.
-            </p>
-          </article>
-
-          <article class="card">
-            <h3>Orion180 Insurance</h3>
-            <span class="highlight">Simpler Reconciliation</span>
-            <p>
-              Delivered a Cash Application platform, an internal tool, that streamlined
-              payment reconciliation, improved financial visibility,
-              and reduced manual effort.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section id="projects" aria-labelledby="projects-title">
-        <h2 id="projects-title">Featured Products &amp; Projects</h2>
-        <p class="section-intro">
-          Selected customer-facing products, enterprise tools, and personal AI projects.
-        </p>
-
-        <article class="project">
-          <div class="project-heading">
-            <h3>Date-Only Search</h3>
-            <span class="badge">Shipped consumer product</span>
-          </div>
-          <p class="project-description"><strong>Club Wyndham &amp; WorldMark | Travel + Leisure Co.</strong></p>
-          <p class="project-description">
+</div>
+</section>
+<section aria-labelledby="impact-title" id="impact">
+<h2 id="impact-title">Selected product impact</h2>
+<p class="section-intro">Recent examples of customer-facing product delivery and AI-assisted product operations.</p>
+<div class="cards">
+<article class="card"><h3>Date-Only Search</h3><span class="highlight">50% adoption</span><p>Led a more flexible resort search experience across Club Wyndham and WorldMark, influencing approximately 15% of bookings.</p></article>
+<article class="card"><h3>Production Defect Intelligence</h3><span class="highlight">Evidence-led prioritization</span><p>Developed a skill that enriches Jira production defects with FullStory and Dynatrace insights to help assess impact and prioritize fixes.</p></article>
+<article class="card"><h3>EDX Release Priorities</h3><span class="highlight">Release visibility</span><p>Created an AI-assisted dashboard to surface prioritized production defects alongside features, enhancements, and release readiness.</p></article>
+</div>
+</section>
+<section aria-labelledby="projects-title" id="projects">
+<h2 id="projects-title">Featured Products &amp; Projects</h2>
+<p class="section-intro">Customer-facing launches and connected enterprise product workflows.</p>
+<article class="project">
+<div class="project-heading">
+<h3>Date-Only Search</h3>
+<span class="badge">Shipped consumer product</span>
+</div>
+<p class="project-description"><strong>Club Wyndham &amp; WorldMark | Travel + Leisure Co.</strong></p>
+<p class="project-description">
             Led product delivery of a resort availability search experience that lets
             owners search by travel dates without choosing a destination first,
             making vacation discovery more flexible.
           </p>
-          <h4>Product Impact</h4>
-          <ul>
-            <li>Achieved approximately 50% adoption.</li>
-            <li>Influenced approximately 25% of bookings.</li>
-            <li>Reduced friction in resort discovery and booking.</li>
-          </ul>
-          <p class="project-description"><strong>My role:</strong> Product strategy,
+<h4>Product Impact</h4>
+<ul>
+<li>Achieved approximately 50% adoption.</li>
+<li>Influenced approximately 15% of bookings.</li>
+<li>Reduced friction in resort discovery and booking.</li>
+</ul>
+<p class="project-description"><strong>My role:</strong> Product strategy,
             requirements, roadmap prioritization, cross-functional delivery,
             and performance analysis.</p>
-        </article>
+<div aria-label="Date-Only Search production screenshots" class="screenshot-grid">
+<figure class="project-figure"><img alt="Club Wyndham Date-Only Search production interface showing a date range calendar and resort availability search" height="912" loading="lazy" src="assets/Club_Wyndham_Date_Only_Search.webp" width="1664"/><figcaption>Club Wyndham — Date-Only Search experience (production screenshot).</figcaption></figure>
+<figure class="project-figure"><img alt="WorldMark Date-Only Search production interface showing date selection and resort availability results" height="896" loading="lazy" src="assets/WorldMark_Date_Only_Search.webp" width="1830"/><figcaption>WorldMark — Date-Only Search experience (production screenshot).</figcaption></figure>
+</div></article>
+<article class="project">
+<div class="project-heading">
+<h3>Production Defect Intelligence &amp; EDX Release Priorities</h3>
+<span class="badge">Connected enterprise workflow</span>
+</div>
+<p class="project-description"><strong>Claude Code skill · Jira defect enrichment · Claude Artifacts dashboard</strong></p>
+<p class="project-description">Built a connected approach to production-defect prioritization: a custom skill adds FullStory session insights and Dynatrace performance evidence to Jira defect tickets, helping teams assess customer impact and urgency. The EDX Release Priorities Dashboard then brings those enriched Jira priorities together with other release work to support planning and trade-off decisions.</p>
+<div aria-label="Defect intelligence workflow" class="workflow"><span>FullStory + Dynatrace</span><span aria-hidden="true">→</span><span>Defect enrichment skill</span><span aria-hidden="true">→</span><span>Jira tickets</span><span aria-hidden="true">→</span><span>EDX priorities dashboard</span></div><figure class="project-figure">
+<img alt="Illustrative EDX release priorities dashboard using fictional ticket data, with production defects, release tracking, and impact assessments" height="916" loading="lazy" src="assets/EDX_Dashboard_Demo.png" width="1717"/>
+<figcaption>Illustrative dashboard demo using fictional data; not an actual production report.</figcaption>
+</figure>
+<h4>How the workflow connects</h4>
+<ul><li>Review production defects using customer-session and performance signals from FullStory and Dynatrace.</li><li>Enrich Jira defect tickets with relevant evidence and impact context.</li><li>Use the enriched Jira information to support defect prioritization.</li><li>Surface prioritized defects, enhancements, features, and release readiness in the EDX dashboard.</li></ul>
+<ul aria-label="Dashboard technologies" class="tags">
+<li>Claude Artifacts</li><li>Claude Code</li><li>Jira</li>
+<li>Dynatrace</li><li>FullStory</li>
+</ul>
+</article>
 
-        <article class="project">
-          <div class="project-heading">
-            <h3>EDX Release Priorities Dashboard</h3>
-            <span class="badge">Enterprise AI project</span>
-          </div>
-          <p class="project-description"><strong>Claude Artifacts &amp; AI-Assisted Workflows</strong></p>
-          <p class="project-description">
-            Designed and developed an interactive release management dashboard
-            consolidating Jira delivery information, release readiness, and
-            product impact assessments to support data-informed prioritization.
-          </p>
-          <figure class="project-figure">
-            <img src="EDX_Dashboard_Demo.png"
-                 alt="Illustrative EDX release priorities dashboard using fictional ticket data, with production defects, release tracking, and impact assessments"
-                 width="1717" height="916" loading="lazy">
-            <figcaption><em>Illustrative dashboard demo using fictional data; not an actual production report.</em></figcaption>
-          </figure>
-          <h4>Key Capabilities</h4>
-          <ul>
-            <li>Multi-release planning and visibility.</li>
-            <li>Jira epic and technical story tracking.</li>
-            <li>Feature, enhancement, compliance, and defect categorization.</li>
-            <li>Testing and release readiness monitoring.</li>
-            <li>Customer impact analysis informed by Dynatrace and FullStory insights.</li>
-          </ul>
-          <ul class="tags" aria-label="Dashboard technologies">
-            <li>Claude Artifacts</li><li>Claude Code</li><li>Jira</li>
-            <li>Dynatrace</li><li>FullStory</li>
-          </ul>
-        </article>
-
-        <article class="project">
-          <div class="project-heading">
-            <h3>Jobzy-Agent</h3>
-            <span class="badge">Personal project · In Development</span>
-          </div>
-
-          <p class="project-description">
+<article class="project"><div class="project-heading"><h3>Regression Defect Agent</h3><span class="badge">Enterprise AI workflow</span></div><p class="project-description">Developed an AI-assisted workflow to support regression-defect analysis and the preparation of structured Jira defect documentation. Human review remains part of the process before findings are used for delivery decisions.</p><ul aria-label="Regression workflow technologies" class="tags"><li>Claude Code</li><li>Jira</li><li>Regression analysis</li><li>Human-in-the-loop</li></ul></article></section><section aria-labelledby="ai-lab-title" id="ai-lab"><h2 id="ai-lab-title">Personal AI Lab</h2><p class="section-intro">Independent experiments and hands-on learning outside my enterprise product work.</p><article class="project">
+<div class="project-heading">
+<h3>Jobzy-Agent</h3>
+<span class="badge">Personal project · In Development</span>
+</div>
+<p class="project-description">
             An AI-powered job-search assistant I’m building to help
             organize opportunities and evaluate how well a job matches
             my experience.
           </p>
-
-          <div class="project-columns">
-            <div>
-              <h4>Working Today</h4>
-              <ul>
-                <li>Accepts a pasted job description through a form.</li>
-                <li>Extracts structured job requirements using an AI model.</li>
-                <li>Retrieves my master résumé from Google Drive.</li>
-                <li>Compares job requirements with résumé evidence.</li>
-                <li>Saves the assessment, including strengths and gaps,
+<div class="project-columns">
+<div>
+<h4>Working Today</h4>
+<ul>
+<li>Accepts a pasted job description through a form.</li>
+<li>Extracts structured job requirements using an AI model.</li>
+<li>Retrieves my master résumé from Google Drive.</li>
+<li>Compares job requirements with résumé evidence.</li>
+<li>Saves the assessment, including strengths and gaps,
                   to PostgreSQL.</li>
-              </ul>
-            </div>
-
-            <div>
-              <h4>In Development</h4>
-              <ul>
-                <li>Duplicate detection with options to review or
+</ul>
+</div>
+<div>
+<h4>In Development</h4>
+<ul>
+<li>Duplicate detection with options to review or
                   reevaluate an existing job.</li>
-                <li>A dashboard for reviewing assessments and tracking
+<li>A dashboard for reviewing assessments and tracking
                   application status.</li>
-                <li>Tailored résumé generation with human-in-the-loop approval.</li>
-              </ul>
-            </div>
-          </div>
-
-          <ul class="tags" aria-label="Project Technologies">
-            <li>n8n</li>
-            <li>PostgreSQL</li>
-            <li>Docker</li>
-            <li>OpenAI API</li>
-            <li>Google Drive API</li>
-          </ul>
-
-          <a class="button primary"
-             href="https://github.com/BiCo26/Jobzy-agent">
+<li>Tailored résumé generation with human-in-the-loop approval.</li>
+</ul>
+</div>
+</div>
+<ul aria-label="Project Technologies" class="tags">
+<li>n8n</li>
+<li>PostgreSQL</li>
+<li>Docker</li>
+<li>OpenAI API</li>
+<li>Google Drive API</li>
+</ul>
+<a class="button primary" href="https://github.com/BiCo26/Jobzy-agent">
             Explore the Repository →
           </a>
-        </article>
-      </section>
-
-      <section class="contact" id="contact"
-               aria-labelledby="contact-title">
-        <h2 id="contact-title">Let’s Connect</h2>
-        <p class="section-intro">
+</article></section>
+<section aria-labelledby="contact-title" class="contact" id="contact">
+<h2 id="contact-title">Let’s Connect</h2>
+<p class="section-intro">
           Interested in my product work or what I’m building?
           Get in touch.
         </p>
-        <div class="actions">
-          <a class="button primary"
-             href="mailto:Bianca.Cortes.Product@gmail.com">
+<div class="actions">
+<a class="button primary" href="mailto:Bianca.Cortes.Product@gmail.com">
             Email me
           </a>
-          <a class="button" href="https://github.com/BiCo26">
+<a class="button" href="https://github.com/BiCo26">
             GitHub
           </a>
-        </div>
-      </section>
-    </main>
-
-    <footer>
+</div>
+</section>
+</main>
+<footer>
       Bianca Cortes · Technical Product Manager
     </footer>
-  </div>
+</div>
 </body>
 </html>
