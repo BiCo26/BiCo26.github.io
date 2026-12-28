@@ -189,6 +189,22 @@
 
     .project { padding: clamp(1.5rem, 4vw, 2.5rem); }
 
+    .project + .project { margin-top: 1.5rem; }
+
+    .project-figure { margin: 1.5rem 0; }
+    .project-figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    .project-figure figcaption {
+      margin-top: 0.65rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
     .project-heading {
       display: flex;
       align-items: center;
@@ -306,7 +322,7 @@
         </p>
 
         <div class="actions">
-          <a class="button primary" href="#projects">Explore Jobzy</a>
+          <a class="button primary" href="#projects">Explore Projects</a>
           <a class="button" href="https://github.com/BiCo26">
             View GitHub profile
           </a>
@@ -353,11 +369,63 @@
       </section>
 
       <section id="projects" aria-labelledby="projects-title">
-        <h2 id="projects-title">Building in Practice</h2>
+        <h2 id="projects-title">Featured Products &amp; Projects</h2>
         <p class="section-intro">
-          Applying product thinking through hands-on implementation,
-          testing, and iteration.
+          Selected customer-facing products, enterprise tools, and personal AI projects.
         </p>
+
+        <article class="project">
+          <div class="project-heading">
+            <h3>Date-Only Search</h3>
+            <span class="badge">Shipped consumer product</span>
+          </div>
+          <p class="project-description"><strong>Club Wyndham &amp; WorldMark | Travel + Leisure Co.</strong></p>
+          <p class="project-description">
+            Led product delivery of a resort availability search experience that lets
+            owners search by travel dates without choosing a destination first,
+            making vacation discovery more flexible.
+          </p>
+          <h4>Product Impact</h4>
+          <ul>
+            <li>Achieved approximately 50% adoption.</li>
+            <li>Influenced approximately 15% of bookings.</li>
+            <li>Reduced friction in resort discovery and booking.</li>
+          </ul>
+          <p class="project-description"><strong>My role:</strong> Product strategy,
+            requirements, roadmap prioritization, cross-functional delivery,
+            and performance analysis.</p>
+        </article>
+
+        <article class="project">
+          <div class="project-heading">
+            <h3>EDX Release Priorities Dashboard</h3>
+            <span class="badge">Enterprise AI project</span>
+          </div>
+          <p class="project-description"><strong>Claude Artifacts &amp; AI-Assisted Workflows</strong></p>
+          <p class="project-description">
+            Designed and developed an interactive release management dashboard
+            consolidating Jira delivery information, release readiness, and
+            product impact assessments to support data-informed prioritization.
+          </p>
+          <figure class="project-figure">
+            <img src="assets/EDX_Dashboard_Demo.png"
+                 alt="Illustrative EDX release priorities dashboard using fictional ticket data, with production defects, release tracking, and impact assessments"
+                 width="1717" height="916" loading="lazy">
+            <figcaption>Illustrative dashboard demo using fictional data; not an actual production report.</figcaption>
+          </figure>
+          <h4>Key Capabilities</h4>
+          <ul>
+            <li>Multi-release planning and visibility.</li>
+            <li>Jira epic and technical story tracking.</li>
+            <li>Feature, enhancement, compliance, and defect categorization.</li>
+            <li>Testing and release readiness monitoring.</li>
+            <li>Customer impact analysis informed by Dynatrace and FullStory insights.</li>
+          </ul>
+          <ul class="tags" aria-label="Dashboard technologies">
+            <li>Claude Artifacts</li><li>Claude Code</li><li>Jira</li>
+            <li>Dynatrace</li><li>FullStory</li>
+          </ul>
+        </article>
 
         <article class="project">
           <div class="project-heading">
